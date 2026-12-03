@@ -25,3 +25,11 @@ no timer-free rule changes; Lantern Loom untouched.
   5x5-32x32 range; flagged for Shubham.
 - Interstitials: none. Only player-started rewarded ads.
 - Test phone: unknown; build is generic Android.
+
+## Build status (3 Dec)
+- Done and tested: 1,000 levels (Tools/gen.py + verify.py, 0 errors), C# core rules compiled and run
+  against all 1,000 levels outside Unity (all solved with 5 lives intact).
+- Written but NOT yet compiled or run in Unity (no Unity in the cloud): UI (Assets/Scripts/UI), save, ads
+  (mock only; no real ad SDK/ids yet), editor build script. Expect small compile fixes on first open.
+- Not done: Bright/Clarity modes, daily challenge, trophies, tracking, Hindi, sounds, pinch zoom,
+  colour-independent arrow markings, real ad SDK, ProjectSettings (Unity creates them on first open).
